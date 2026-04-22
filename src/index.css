@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600&family=Outfit:wght@200;300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  
+  --color-elegant-bg: #020d08;
+  --color-elegant-card: #0a1f14;
+  --color-elegant-sidebar: #05140d;
+  --color-elegant-border: #143324;
+  --color-elegant-accent: #4ade80;
+  --color-elegant-text: #e2e8f0;
+  --color-elegant-header: #000000;
+}
+
+@layer base {
+  body {
+    @apply bg-elegant-bg text-elegant-text font-sans overflow-hidden;
+  }
+}
